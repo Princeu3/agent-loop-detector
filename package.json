@@ -1,0 +1,56 @@
+{
+  "name": "agent-loop-detector",
+  "version": "0.1.0",
+  "description": "Detect and break repetitive loops in tool-using AI agents — catches identical repeated tool calls, cyclic tool-call patterns, and idle status-check loops, and returns a corrective nudge.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "ai-agents",
+    "llm-agents",
+    "loop-detection",
+    "agent-loops",
+    "react-agent",
+    "tool-use",
+    "infinite-loop",
+    "guardrails",
+    "autonomous-agents",
+    "agent-safety",
+    "typescript",
+    "llm"
+  ],
+  "author": "Prince Upadhyay <prince.upadhyay@boasafraag.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Princeu3/agent-loop-detector.git"
+  },
+  "homepage": "https://princeu3.github.io/agent-loop-detector/",
+  "bugs": {
+    "url": "https://github.com/Princeu3/agent-loop-detector/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.6.0"
+  }
+}

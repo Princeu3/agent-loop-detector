@@ -1,0 +1,10 @@
+This package was extracted, refactored, decoupled, and is maintained by
+Prince Upadhyay (https://github.com/Princeu3).
+
+It includes code originally derived from the Conway-Research/automaton project:
+  https://github.com/Conway-Research/automaton
+which is distributed under the MIT License. Original portions are
+Copyright (c) 2026 Conway Research.
+
+The extraction removes project-specific coupling (Conway APIs, SQLite schema,
+internal types) and re-packages the reusable logic as a standalone library.
